@@ -91,7 +91,7 @@ nav:
           - Registering Resource: resources/register.md
 
     - Technical:
-          - Architecture: technical/arthitecture.md
+          - Architecture: technical/architecture.md
           - APIs: technical/api.md
           - ezBIDS: technical/ezBIDS.md
 
